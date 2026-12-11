@@ -94,3 +94,4 @@ Community forum: https://gamex-fps-booster.forumotion.com/f17-rainbow-six-siege-
 ## Keywords
 
 *rainbow six siege fps booster, r6 fps boost, rainbow six siege performance mod, rainbow six siege optimization, r6 mod, r6 mods, fps booster, performance mod*
+ 
